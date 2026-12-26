@@ -1,0 +1,14 @@
+/* iframe 宿主的铺满规则；主题变量与底色由 app/theme.css 负责。 */
+
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+}
